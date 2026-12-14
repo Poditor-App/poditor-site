@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poditor: plan and finish podcast episodes</title>
+  <meta name="description" content="Poditor plans your podcast episodes, pulls the transcript from your YouTube stream replay, and writes the titles, summaries and chapters from it.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/favicon.svg" alt="">Poditor</a>
+      <nav>
+        <a class="link" href="#features">Features</a>
+        <a class="link" href="#how">How it works</a>
+        <a class="btn primary" href="https://studio.poditor.app">Sign in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero wrap">
+      <h1>Plan the episode. Stream it. Poditor drafts the rest.</h1>
+      <p>Poditor keeps your episode plans in one place, pulls the transcript from your YouTube stream replay, and drafts the titles, show notes and chapters from what was actually said.</p>
+      <div class="actions">
+        <a class="btn primary lg" href="https://studio.poditor.app">Sign in with Google</a>
+        <a class="btn lg" href="#how">See how it works</a>
+      </div>
+    </div>
+
+    <section class="alt" id="features">
+      <div class="wrap">
+        <h2>Everything between the idea and the upload</h2>
+        <p class="lead">Built for shows that stream live on YouTube and publish as a podcast.</p>
+        <div class="grid">
+          <div class="card"><div class="icon">1</div><h3>Episode planning</h3><p>Topic, guests, air date, a timed rundown with talking points, and research links for every episode.</p></div>
+          <div class="card"><div class="icon">2</div><h3>Film lookup</h3><p>Add a film and get the poster, director, cast, runtime and synopsis, so names are spelled right everywhere.</p></div>
+          <div class="card"><div class="icon">3</div><h3>Replay transcripts</h3><p>Pick the stream replay and Poditor requests its captions, cleans them up, and exports TXT or SRT.</p></div>
+          <div class="card"><div class="icon">4</div><h3>Writing from the transcript</h3><p>Title options, a Spotify summary, a YouTube description, chapters and keywords, in your show's own style.</p></div>
+          <div class="card"><div class="icon">5</div><h3>Publish checklist</h3><p>Each show has its own list of steps, so nothing gets missed before an episode goes out.</p></div>
+          <div class="card"><div class="icon">6</div><h3>Saved to your Drive</h3><p>Transcripts and show notes go into a folder for each show and episode in your own Google Drive.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <p class="lead">Three steps per episode.</p>
+        <div class="steps">
+          <div class="card"><h3>Plan</h3><p>Write the plan and rundown before you go live, and add the films you'll talk about.</p></div>
+          <div class="card"><h3>Stream</h3><p>Go live on YouTube as usual. Afterwards, link the replay and request its transcript.</p></div>
+          <div class="card"><h3>Finish</h3><p>Generate the titles, summary, description and chapters, edit what you want, and work through the checklist.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <h2>Your accounts, your keys</h2>
+        <p class="lead">Poditor only reads from YouTube and never posts there. AI writing uses your own Claude, OpenAI or Gemini key, sent straight from your browser. Your data stays in your browser and your Google Drive.</p>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <h2>Ready for your next episode?</h2>
+        <p>Poditor is in beta.</p>
+        <a class="btn primary lg" href="https://studio.poditor.app">Open Poditor Studio</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span id="year">2026</span> Poditor</span>
+      <nav>
+        <a href="/privacy.html">Privacy</a>
+        <a href="https://studio.poditor.app">Sign in</a>
+      </nav>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
