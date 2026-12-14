@@ -1,3 +1,5 @@
+<img src="logo-512.png" alt="Poditor logo" width="72">
+
 # poditor.app
 
 The public website for Poditor. It's a static page with a sign-in link to the studio app at [studio.poditor.app](https://studio.poditor.app) (repo: [poditor-app](https://github.com/poditor/poditor-app)), plus a privacy page that Google's OAuth consent screen can link to.
