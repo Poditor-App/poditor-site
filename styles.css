@@ -29,7 +29,7 @@ nav a.link:hover { color: var(--text); text-decoration: none; }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
 .btn.primary:hover { background: var(--accent-hover); }
 .btn.lg { padding: 12px 22px; font-size: 16px; }
-.hero { padding: 96px 0 72px; text-align: center; }
+.hero { padding-top: 96px; padding-bottom: 72px; text-align: center; }
 .hero h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 auto 18px; max-width: 760px; }
 .hero p { font-size: 19px; color: var(--muted); max-width: 620px; margin: 0 auto 32px; }
 .hero .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
@@ -55,4 +55,4 @@ footer a { color: var(--muted); }
 .prose h1 { font-size: 34px; margin: 0 0 8px; }
 .prose h2 { text-align: left; font-size: 20px; margin: 32px 0 8px; }
 .prose p, .prose li { color: var(--text); }
-@media (max-width: 640px) { nav a.link { display: none; } .hero { padding: 64px 0 48px; } }
+@media (max-width: 640px) { nav a.link { display: none; } .hero { padding-top: 64px; padding-bottom: 48px; } }
