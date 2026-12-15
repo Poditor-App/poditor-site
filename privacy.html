@@ -3,47 +3,131 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy | Poditor Studio</title>
+  <title>Privacy Policy | Poditor Studio</title>
+  <meta name="description" content="What Poditor and Poditor Studio collect, why, where it goes, and how to remove it.">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
+  <script>try{var t=localStorage.getItem('poditor.site.theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <header>
     <div class="wrap">
-      <a class="brand" href="/"><img src="/favicon.svg" alt="">Poditor Studio</a>
-      <nav><a class="btn primary" href="https://studio.poditor.app">Sign in</a></nav>
+      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="20" height="23">Poditor Studio</a>
+      <nav>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+        <a class="btn primary" href="https://studio.poditor.app">Sign in</a>
+      </nav>
     </div>
   </header>
   <main class="prose">
-    <h1>Privacy</h1>
-    <p>Last updated December 15, 2026.</p>
+    <h1>Privacy Policy</h1>
+    <p class="muted">Effective December 15, 2026</p>
 
-    <h2>What Poditor Studio accesses</h2>
-    <p>When you sign in with Google, Poditor Studio asks for:</p>
+    <p>This policy covers poditor.app and the Poditor Studio app at studio.poditor.app (together, "Poditor"). Poditor is run by Focus IT Consulting, LLC ("we" or "us"). It explains what we collect, why, where it goes, and how to remove it. If you have a question, email <a href="mailto:privacy@poditor.app">privacy@poditor.app</a>.</p>
+
+    <h2>The short version</h2>
     <ul>
-      <li><b>Google Drive (files Poditor Studio creates):</b> to save transcript and show notes exports to a folder it creates. Poditor Studio can't see any other file in your Drive.</li>
-      <li><b>YouTube (read):</b> to list your channel's videos and to download the captions of your own stream replays. Google requires its broader YouTube permission for caption downloads. Poditor Studio currently uses it only to read captions.</li>
-      <li><b>Your name, email and profile picture:</b> to show who is signed in.</li>
+      <li>You sign in with Google. We see your name, email address and profile picture.</li>
+      <li>Your shows and episodes are stored in our database so you can reach them from any device and share them with people you invite.</li>
+      <li>We don't sell your data, show ads, or use your data to train AI models.</li>
+      <li>If you use Digital Producer, your episode notes and transcript go straight from your browser to the AI provider you picked, using your own key.</li>
+      <li>Poditor changes a YouTube video only when you review the change and press Update YouTube.</li>
+      <li>You can delete your Poditor data from Settings and disconnect Poditor from your Google account at any time.</li>
     </ul>
 
-    <h2>Where your data lives</h2>
-    <p>Your shows and episodes (plans, rundowns, research, transcripts and Digital Producer drafts) are saved in Poditor Studio's database on Cloudflare, under your Google account. Only you, and people you add to a show, can see them. Each request is checked against your Google sign-in; Poditor Studio doesn't store your sign-in. Your browser keeps a copy so the app loads quickly, and exports go to your own Google Drive.</p>
+    <h2>What we collect and why</h2>
+    <p><b>Your Google account.</b> When you sign in, Google tells us your name, email address and profile picture. We use them to show who is signed in, to keep your shows tied to you, and to check every request you make to our database.</p>
+    <p><b>Your work in Poditor.</b> Shows, episodes, plans, rundowns, research links, film details, transcripts, Digital Producer drafts, checklists and settings you enter. We store these to run the app for you.</p>
+    <p><b>Podcast feeds.</b> If you add your show's RSS feed, our server fetches that public feed and passes it to your browser to show your cover art, episodes and publish status.</p>
+    <p><b>Film searches.</b> If film lookup is on for a show, the title or year you search for goes through our server to The Movie Database (TMDB). Nothing else about you is sent.</p>
+    <p><b>Basic server logs.</b> Our hosting providers, GitHub Pages and Cloudflare, keep short-term technical logs such as IP address, browser type and the time of a request. We use these only to keep the service running and secure.</p>
+    <p>We do not use analytics, advertising or tracking tools on poditor.app or in Poditor Studio.</p>
 
-    <h2>AI providers</h2>
-    <p>If you add an AI key (Claude, OpenAI or Gemini), your episode plan and transcript are sent from your browser directly to that provider to write titles and descriptions, under that provider's terms. Your key stays in your browser and is never sent to Poditor Studio's database.</p>
+    <h2>Google and YouTube data</h2>
+    <p>Poditor uses YouTube API Services and Google APIs. Connecting YouTube is optional. When you connect, Google shows you exactly what you are granting. Here is what each permission is for.</p>
+    <div class="table">
+      <table>
+        <thead><tr><th>Permission</th><th>What Google's consent screen says</th><th>What Poditor does with it</th></tr></thead>
+        <tbody>
+          <tr><td>Name, email, profile picture</td><td>See your personal info and email address</td><td>Shows who is signed in and links your shows to your account.</td></tr>
+          <tr><td>Google Drive (files Poditor creates)</td><td>See, edit, create and delete only the specific Drive files you use with this app</td><td>Creates a "Poditor Studio" folder and saves your data file, transcripts and show notes exports there. Poditor can't see any other file in your Drive.</td></tr>
+          <tr><td>YouTube (read)</td><td>View your YouTube account</td><td>Lists your channel's videos and finds your stream replays.</td></tr>
+          <tr><td>YouTube (captions and video details)</td><td>See, edit and delete your YouTube videos, ratings, comments and captions</td><td>Downloads the captions of your own videos so Poditor can build a transcript. When you ask, it also updates a video's title, description (including chapters) and tags. Poditor never changes a video's privacy setting, never uploads or deletes videos, and never touches comments or ratings.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><b>Updating a video.</b> Poditor writes to YouTube only after you pick the fields to change, review the old and new text side by side, and press Update YouTube. Each update is a separate approval. Just before it sends a change, Poditor saves the video's previous title, description and tags with the episode so you can restore them. Those saved values are erased 30 days after the update.</p>
+    <p><b>Transcripts.</b> Caption text you request from YouTube is cleaned up and saved with the episode. YouTube's rules let Poditor keep it for 30 days, so it is erased 30 days after you request it unless you request it again. The titles, descriptions and chapters you write from it stay, because they are your own work. If you export a transcript to your Google Drive, that copy is yours and Poditor doesn't remove it.</p>
+    <p><b>Your sign-in.</b> We don't store your Google password or access tokens on our servers. Access tokens stay in your browser tab and expire after about an hour. To reconnect faster, your browser remembers which Google account and YouTube channel you used last, but not the tokens themselves.</p>
+    <p>By using Poditor's YouTube features you also agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of your data is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <p><b>Limited Use.</b> Poditor's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. In plain terms: we use Google data only to provide the features you see in Poditor. We don't use it for advertising, we don't sell it, we don't let people read it except as described below, and we don't use Google user data, including data from Google Workspace APIs such as Drive, to develop, improve or train general AI or machine learning models.</p>
 
-    <h2>Film lookup</h2>
-    <p>Film searches go through Poditor Studio's service on Cloudflare that forwards them to TMDB. Only the film title and year are sent.</p>
+    <h2>AI providers you choose</h2>
+    <p>Digital Producer writes titles, summaries, descriptions and chapters. To use it, you add your own API key for Anthropic (Claude), OpenAI or Google (Gemini). When you ask for a draft, your browser sends the episode's transcript, plan notes, film details and show writing settings directly to that provider. This can include caption text that came from YouTube. The request does not pass through our servers, and the provider's own terms and privacy policy apply to it.</p>
+    <p>Your key is kept in your browser for the current tab only, unless you tick "Remember on this device", in which case it stays in that browser until you remove it. We never receive or store your key.</p>
 
-    <h2>Removing access</h2>
-    <p>You can remove Poditor Studio's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Your files in Drive stay yours.</p>
+    <h2>Who can see your data</h2>
+    <ul>
+      <li><b>You and people you invite.</b> A show and its episodes are visible to its members. Today the person who creates a show is its only member.</li>
+      <li><b>Service providers who run Poditor for us:</b> Cloudflare (database and server), GitHub (website hosting) and Google (sign-in and the APIs above). They handle data only to provide their service.</li>
+      <li><b>Services you connect yourself:</b> YouTube, the AI provider you choose, and TMDB for film lookups.</li>
+      <li><b>When the law requires it</b>, or to protect people's safety or Poditor's security.</li>
+    </ul>
+    <p>We don't sell or rent your personal information, and we don't share it for advertising.</p>
 
-    <h2>Use of Google data</h2>
-    <p>Poditor Studio's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <h2>Content loaded from other sites</h2>
+    <p>Poditor shows video thumbnails from YouTube, film posters from TMDB, and podcast cover art from your feed's host. Your browser loads these images straight from those sites, so they see your IP address the same way any website would.</p>
+
+    <h2>What Poditor stores on your device</h2>
+    <p>Poditor does not set its own cookies. It uses your browser's local storage to keep a copy of your shows so the app loads quickly, to remember settings such as light or dark mode, to remember the name, email address and picture of the Google account you used last and the name of the YouTube channel you connected, and to hold your AI key if you choose to. Google's sign-in service may set its own cookies on accounts.google.com when you sign in. Delete my data clears what Poditor keeps on that device, and so does clearing your browser's site data. On poditor.app, your browser remembers only your light or dark choice, if you make one.</p>
+
+    <h2>How long we keep it</h2>
+    <ul>
+      <li>Shows and episodes stay until you delete them or delete your data.</li>
+      <li>When you delete a show or an episode, it is hidden right away and permanently erased 7 days later.</li>
+      <li>When you use Delete my data, your shows, episodes, transcripts and account record are erased from our database right away.</li>
+      <li>Caption text received from YouTube is erased 30 days after you request it, unless you request it again.</li>
+      <li>Saved previous values of a YouTube video are erased 30 days after the update.</li>
+      <li>Server logs are kept for a short time by Cloudflare and GitHub under their own policies.</li>
+    </ul>
+
+    <h2>Removing access and deleting your data</h2>
+    <ul>
+      <li><b>Disconnect YouTube:</b> in Poditor Studio, open Settings and choose Disconnect YouTube. Poditor revokes its YouTube access with Google and removes the transcripts and saved YouTube values from your episodes. The titles, descriptions and chapters you wrote stay.</li>
+      <li><b>Disconnect from Google:</b> go to your <a href="https://myaccount.google.com/permissions">Google Account permissions page</a>, choose Poditor Studio, and remove access. This stops Poditor from reaching your Drive and YouTube. Your files in Drive stay yours. Caption text Poditor already holds is erased within 30 days under the rule above.</li>
+      <li><b>Delete your Poditor data:</b> in Poditor Studio, open Settings and use Delete my data. It erases your shows, episodes, transcripts and account record from our database, moves Poditor's data file in your Drive to the trash, and clears Poditor from that browser. You can also email <a href="mailto:privacy@poditor.app">privacy@poditor.app</a> from the address you sign in with, and we will delete it within 7 days.</li>
+    </ul>
+    <p>Deleting data in Poditor never changes or deletes anything on YouTube. Exports you saved to your Google Drive stay there until you remove them.</p>
+
+    <h2>Security</h2>
+    <p>All traffic to and from Poditor uses HTTPS. Every request to our database is checked against your Google sign-in, and you can only reach shows you belong to. API keys for our own services are kept on the server, never in the app or the code.</p>
+
+    <h2>Children</h2>
+    <p>Poditor is not meant for anyone under 13. We don't knowingly collect data from children. If you think a child has given us data, email us and we will delete it.</p>
+
+    <h2>Your rights</h2>
+    <p>Depending on where you live, you may have the right to see, correct, download or delete your data, or to object to how we use it. Email <a href="mailto:privacy@poditor.app">privacy@poditor.app</a> and we will answer within 30 days. You can also complain to your local data protection authority.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If we change this policy, we will update the date at the top. If a change means we use your data in a new way, we will tell you in the app and ask you to agree again before it applies to you.</p>
+
+    <h2>Contact</h2>
+    <p>Focus IT Consulting, LLC<br><a href="mailto:privacy@poditor.app">privacy@poditor.app</a></p>
+    <p class="muted small">See also the <a href="/terms.html">Terms of Service</a>.</p>
   </main>
   <footer>
-    <div class="wrap"><span>&copy; 2026 Poditor Studio</span><nav><a href="/">Home</a></nav></div>
+    <div class="wrap">
+      <span>&copy; <span id="year">2026</span> Focus IT Consulting, LLC</span>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/terms.html">Terms</a>
+        <a href="/privacy.html">Privacy</a>
+      </nav>
+    </div>
   </footer>
+  <script src="/site.js" defer></script>
 </body>
 </html>
