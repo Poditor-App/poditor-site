@@ -41,6 +41,7 @@
     <h2>What we collect and why</h2>
     <p><b>Your Google account.</b> When you sign in, Google tells us your name, email address and profile picture. We use them to show who is signed in, to keep your shows tied to you, and to check every request you make to our database.</p>
     <p><b>Your work in Poditor.</b> Shows, episodes, plans, rundowns, research links, film details, transcripts, Digital Producer drafts, checklists and settings you enter. We store these to run the app for you.</p>
+    <p><b>Team invites.</b> When a producer invites someone to a show, we store the email address they typed, the role, and who sent it, so the invite can be matched to that person's Google sign-in. Poditor doesn't send the email itself; the producer sends the link from their own email or chat.</p>
     <p><b>Podcast feeds.</b> If you add your show's RSS feed, our server fetches that public feed and passes it to your browser to show your cover art, episodes and publish status.</p>
     <p><b>Film searches.</b> If film lookup is on for a show, the title or year you search for goes through our server to The Movie Database (TMDB). Nothing else about you is sent.</p>
     <p><b>Basic server logs.</b> Our hosting providers, GitHub Pages and Cloudflare, keep short-term technical logs such as IP address, browser type and the time of a request. We use these only to keep the service running and secure.</p>
@@ -60,18 +61,18 @@
       </table>
     </div>
     <p><b>Updating a video.</b> Poditor writes to YouTube only after you pick the fields to change, review the old and new text side by side, and press Update YouTube. Each update is a separate approval. Just before it sends a change, Poditor saves the video's previous title, description and tags with the episode so you can restore them. Those saved values are erased 30 days after the update.</p>
-    <p><b>Transcripts.</b> Caption text you request from YouTube is cleaned up and saved with the episode. YouTube's rules let Poditor keep it for 30 days, so it is erased 30 days after you request it unless you request it again. The titles, descriptions and chapters you write from it stay, because they are your own work. If you export a transcript to your Google Drive, that copy is yours and Poditor doesn't remove it.</p>
+    <p><b>Transcripts.</b> Caption text you request from YouTube is cleaned up and saved with the episode. YouTube's rules let Poditor keep it for 30 days, so it is erased 30 days after you request it unless you request it again. Only someone who manages the show's YouTube channel can request it; once requested, the show's Producers and Talent can read it. The titles, descriptions and chapters you write from it stay, because they are your own work. If you export a transcript to your Google Drive, that copy is yours and Poditor doesn't remove it.</p>
     <p><b>Your sign-in.</b> We don't store your Google password or access tokens on our servers. Access tokens stay in your browser tab and expire after about an hour. To reconnect faster, your browser remembers which Google account and YouTube channel you used last, but not the tokens themselves.</p>
     <p>By using Poditor's YouTube features you also agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of your data is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
     <p><b>Limited Use.</b> Poditor's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. In plain terms: we use Google data only to provide the features you see in Poditor. We don't use it for advertising, we don't sell it, we don't let people read it except as described below, and we don't use Google user data, including data from Google Workspace APIs such as Drive, to develop, improve or train general AI or machine learning models.</p>
 
     <h2>AI providers you choose</h2>
     <p>Digital Producer writes titles, summaries, descriptions and chapters. To use it, you add your own API key for Anthropic (Claude), OpenAI or Google (Gemini). When you ask for a draft, your browser sends the episode's transcript, plan notes, film details and show writing settings directly to that provider. This can include caption text that came from YouTube. The request does not pass through our servers, and the provider's own terms and privacy policy apply to it.</p>
-    <p>Your key is kept in your browser for the current tab only, unless you tick "Remember on this device", in which case it stays in that browser until you remove it. We never receive or store your key.</p>
+    <p>Your key is kept in your browser for the current tab only, unless you tick "Remember on this device", in which case it stays in that browser until you remove it. We never receive or store your key, and it is never shared with your teammates. Each person on a team uses their own key.</p>
 
     <h2>Who can see your data</h2>
     <ul>
-      <li><b>You and people you invite.</b> A show and its episodes are visible to its members. Today the person who creates a show is its only member.</li>
+      <li><b>Your show's team.</b> A show and its episodes are visible only to the people on its team. Producers and Talent see the whole show; a Guest sees only the plan and rundown of the episodes they were added to. Team members see each other's name, email address and role, who last edited each part of an episode, and which guests approved it. Removed members lose access right away; what they wrote stays with the show.</li>
       <li><b>Service providers who run Poditor for us:</b> Cloudflare (database and server), GitHub (website hosting) and Google (sign-in and the APIs above). They handle data only to provide their service.</li>
       <li><b>Services you connect yourself:</b> YouTube, the AI provider you choose, and TMDB for film lookups.</li>
       <li><b>When the law requires it</b>, or to protect people's safety or Poditor's security.</li>
@@ -88,7 +89,8 @@
     <ul>
       <li>Shows and episodes stay until you delete them or delete your data.</li>
       <li>When you delete a show or an episode, it is hidden right away and permanently erased 7 days later.</li>
-      <li>When you use Delete my data, your shows, episodes, transcripts and account record are erased from our database right away.</li>
+      <li>When you use Delete my data, every show where you are the only Producer (with its episodes and transcripts), your place on other teams, your invites and your account record are erased from our database right away. Shows that have another Producer stay with their team.</li>
+      <li>Invites that aren't accepted are erased after 14 days.</li>
       <li>Caption text received from YouTube is erased 30 days after you request it, unless you request it again.</li>
       <li>Saved previous values of a YouTube video are erased 30 days after the update.</li>
       <li>Server logs are kept for a short time by Cloudflare and GitHub under their own policies.</li>
@@ -98,7 +100,8 @@
     <ul>
       <li><b>Disconnect YouTube:</b> in Poditor Studio, open Settings and choose Disconnect YouTube. Poditor revokes its YouTube access with Google and removes the transcripts and saved YouTube values from your episodes. The titles, descriptions and chapters you wrote stay.</li>
       <li><b>Disconnect from Google:</b> go to your <a href="https://myaccount.google.com/permissions">Google Account permissions page</a>, choose Poditor Studio, and remove access. This stops Poditor from reaching your Drive and YouTube. Your files in Drive stay yours. Caption text Poditor already holds is erased within 30 days under the rule above.</li>
-      <li><b>Delete your Poditor data:</b> in Poditor Studio, open Settings and use Delete my data. It erases your shows, episodes, transcripts and account record from our database, moves Poditor's data file in your Drive to the trash, and clears Poditor from that browser. You can also email <a href="mailto:privacy@poditor.app">privacy@poditor.app</a> from the address you sign in with, and we will delete it within 7 days.</li>
+      <li><b>Leave a show:</b> open the show's page and choose Leave show. You lose access to it right away.</li>
+      <li><b>Delete your Poditor data:</b> in Poditor Studio, open Settings and use Delete my data. It erases the shows where you are the only Producer (with their episodes and transcripts), takes you off every other team, erases your account record from our database, moves Poditor's data file in your Drive to the trash, and clears Poditor from that browser. You can also email <a href="mailto:privacy@poditor.app">privacy@poditor.app</a> from the address you sign in with, and we will delete it within 7 days.</li>
     </ul>
     <p>Deleting data in Poditor never changes or deletes anything on YouTube. Exports you saved to your Google Drive stay there until you remove them.</p>
 
