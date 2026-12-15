@@ -28,7 +28,7 @@ In GoDaddy, open **My Products > poditor.app > DNS**. First delete the default *
 | AAAA | `@` | `2606:50c0:8001::153` | 1 hour |
 | AAAA | `@` | `2606:50c0:8002::153` | 1 hour |
 | AAAA | `@` | `2606:50c0:8003::153` | 1 hour |
-| CNAME | `www` | `poditor.github.io` | 1 hour |
+| CNAME | `www` | `poditor-app.github.io` | 1 hour |
 | CNAME | `studio` | `poditor.github.io` | 1 hour |
 | TXT | `_github-pages-challenge-poditor` | value from GitHub (step 3 above) | 1 hour |
 
