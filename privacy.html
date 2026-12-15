@@ -17,24 +17,24 @@
   </header>
   <main class="prose">
     <h1>Privacy</h1>
-    <p>Last updated December 14, 2026.</p>
+    <p>Last updated December 15, 2026.</p>
 
     <h2>What Poditor accesses</h2>
     <p>When you sign in with Google, Poditor Studio asks for:</p>
     <ul>
-      <li><b>Google Drive (files Poditor creates):</b> to save your shows, episodes, transcripts and show notes in a Poditor Studio folder. Poditor can't see any other file in your Drive.</li>
-      <li><b>YouTube (read):</b> to list your channel's videos and to download the captions of your own stream replays. Google requires its broader YouTube permission for caption downloads. Poditor only reads with it and never uploads, edits or deletes anything on YouTube.</li>
+      <li><b>Google Drive (files Poditor creates):</b> to save transcript and show notes exports in a Poditor Studio folder. Poditor can't see any other file in your Drive.</li>
+      <li><b>YouTube (read):</b> to list your channel's videos and to download the captions of your own stream replays. Google requires its broader YouTube permission for caption downloads. Poditor currently uses it only to read captions.</li>
       <li><b>Your name, email and profile picture:</b> to show who is signed in.</li>
     </ul>
 
     <h2>Where your data lives</h2>
-    <p>Poditor Studio runs in your browser. Your data is stored in your browser and in your own Google Drive. Poditor has no database and no server that receives your data, transcripts or Google sign-in.</p>
+    <p>Your shows and episodes (plans, rundowns, research, transcripts and Digital Producer drafts) are saved in Poditor's database on Cloudflare, under your Google account. Only you, and people you add to a show, can see them. Each request is checked against your Google sign-in; Poditor doesn't store your sign-in. Your browser keeps a copy so the app loads quickly, and exports go to your own Google Drive.</p>
 
     <h2>AI providers</h2>
-    <p>If you add an AI key (Claude, OpenAI or Gemini), your episode plan and transcript are sent from your browser directly to that provider to write titles and descriptions, under that provider's terms. Your key stays in your browser.</p>
+    <p>If you add an AI key (Claude, OpenAI or Gemini), your episode plan and transcript are sent from your browser directly to that provider to write titles and descriptions, under that provider's terms. Your key stays in your browser and is never sent to Poditor's database.</p>
 
     <h2>Film lookup</h2>
-    <p>Film searches go through a small Poditor service on Cloudflare that forwards them to TMDB. Only the film title and year are sent.</p>
+    <p>Film searches go through Poditor's service on Cloudflare that forwards them to TMDB. Only the film title and year are sent.</p>
 
     <h2>Removing access</h2>
     <p>You can remove Poditor's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Your files in Drive stay yours.</p>
