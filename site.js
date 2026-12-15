@@ -1,3 +1,4 @@
+document.documentElement.classList.add('js');
 // Year in the footer
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
@@ -63,6 +64,7 @@ const current = new IntersectionObserver((entries) => {
   }
 }, { rootMargin: '-45% 0px -50% 0px' });
 document.querySelectorAll('.feature, .flow').forEach((s) => { seen.observe(s); current.observe(s); });
+document.querySelectorAll('.why').forEach((s) => seen.observe(s));
 const hero = document.querySelector('.hero');
 if (hero) new IntersectionObserver(([e]) => { if (e.isIntersecting) links.forEach((a) => a.classList.remove('active')); }, { rootMargin: '-45% 0px -50% 0px' }).observe(hero);
 
