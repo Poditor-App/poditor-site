@@ -5,8 +5,7 @@
   font-display: swap;
 }
 
-/* Opus Nexus: the display face for the wordmark and headings. Only Regular exists so far;
-   add a font-weight: 700 face here when the Bold is ready. */
+/* Opus Nexus: the display face for the wordmark and headings (Regular, Italic, SemiBold, Bold). */
 @font-face {
   font-family: 'Opus Nexus';
   src: url('/fonts/opus-nexus-regular.woff2') format('woff2'), url('/fonts/opus-nexus-regular.otf') format('opentype');
@@ -14,15 +13,61 @@
   font-style: normal;
   font-display: swap;
 }
-/* Opus Nexus has no digits or dashes yet, so those come from a small Manrope subset
+@font-face {
+  font-family: 'Opus Nexus';
+  src: url('/fonts/opus-nexus-italic.woff2') format('woff2'), url('/fonts/opus-nexus-italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Opus Nexus';
+  src: url('/fonts/opus-nexus-semibold.woff2') format('woff2'), url('/fonts/opus-nexus-semibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Opus Nexus';
+  src: url('/fonts/opus-nexus-bold.woff2') format('woff2'), url('/fonts/opus-nexus-bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+/* Opus Nexus has no digits and a few symbols yet (0-9 / | @ % # en dash, em dash,
+   non-breaking hyphen, opening double quote). Those come from a small Manrope subset
    at a matching weight instead of falling back to the body face. */
 @font-face {
   font-family: 'Opus Nexus';
-  src: url('/fonts/opus-nexus-fill.woff2') format('woff2');
+  src: url('/fonts/opus-nexus-fill-700.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
-  unicode-range: U+0023, U+0025, U+002B, U+002D, U+002F, U+0030-0039, U+003D, U+0040, U+007C, U+2011, U+2013;
+  unicode-range: U+0023, U+0025, U+002F, U+0030-0039, U+0040, U+007C, U+2011, U+2013, U+2014, U+201C;
+}
+@font-face {
+  font-family: 'Opus Nexus';
+  src: url('/fonts/opus-nexus-fill-700.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0023, U+0025, U+002F, U+0030-0039, U+0040, U+007C, U+2011, U+2013, U+2014, U+201C;
+}
+@font-face {
+  font-family: 'Opus Nexus';
+  src: url('/fonts/opus-nexus-fill-800.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0023, U+0025, U+002F, U+0030-0039, U+0040, U+007C, U+2011, U+2013, U+2014, U+201C;
+}
+@font-face {
+  font-family: 'Opus Nexus';
+  src: url('/fonts/opus-nexus-fill-800.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0023, U+0025, U+002F, U+0030-0039, U+0040, U+007C, U+2011, U+2013, U+2014, U+201C;
 }
 
 :root {
@@ -80,7 +125,7 @@ header nav:not(.sections) { margin-left: auto; }
 .hero { padding: 72px 0 24px; }
 .eyebrow { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px; font-size: 14px; font-weight: 600; color: var(--muted); }
 .mark { width: 22px; height: 26px; fill: none; stroke: var(--mark); stroke-width: 7; }
-.hero h1 { font-family: var(--display); font-size: clamp(36px, 5.4vw, 60px); line-height: 1.04; letter-spacing: -0.01em; font-weight: 400; margin: 0 0 20px; max-width: 880px; }
+.hero h1 { font-family: var(--display); font-size: clamp(36px, 5.4vw, 60px); line-height: 1.04; letter-spacing: -0.01em; font-weight: 600; margin: 0 0 20px; max-width: 880px; }
 .hero .sub { font-size: 18px; color: var(--muted); max-width: 660px; margin: 0 0 30px; }
 .actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .frame.hero-shot { margin-top: 56px; }
@@ -231,3 +276,4 @@ footer a { color: var(--muted); }
   html { scroll-behavior: auto; }
   .icon *, .mark path { animation: none !important; transition: none !important; stroke-dashoffset: 0 !important; transform: none !important; }
 }
+.nowrap { white-space: nowrap; }

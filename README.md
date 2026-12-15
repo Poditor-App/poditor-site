@@ -4,7 +4,7 @@
 
 The public website for Poditor. It's a static page with a sign-in link to the studio app at [studio.poditor.app](https://studio.poditor.app) (repo: [poditor-app](https://github.com/poditor/poditor-app)), plus a privacy page that Google's OAuth consent screen can link to.
 
-No build step: `index.html`, `privacy.html`, `styles.css` and `site.js` are served as they are. Screenshots of the app live in `img/` as WebP, with a `-dark` copy of each for dark mode. Headings and the wordmark use Opus Nexus (Regular only for now; `fonts/opus-nexus-fill.woff2` supplies the digits and dashes it doesn't have yet). Body text is Manrope (SIL Open Font License, see `fonts/OFL.txt`). Both are served from this repo.
+No build step: `index.html`, `privacy.html`, `styles.css` and `site.js` are served as they are. Screenshots of the app live in `img/` as WebP, with a `-dark` copy of each for dark mode. Headings and the wordmark use Opus Nexus (Regular, Italic, SemiBold and Bold, as WOFF2 with the OTF as a fallback). It has no digits or a few symbols yet, so `fonts/opus-nexus-fill-*.woff2` (small Manrope subsets) supply those. Body text is Manrope (SIL Open Font License, see `fonts/OFL.txt`). Both are served from this repo.
 
 The product name is written **poditor studio**, all lowercase.
 
