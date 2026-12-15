@@ -4,7 +4,9 @@
 
 The public website for Poditor. It's a static page with a sign-in link to the studio app at [studio.poditor.app](https://studio.poditor.app) (repo: [poditor-app](https://github.com/poditor/poditor-app)), plus a privacy page that Google's OAuth consent screen can link to.
 
-No build step: `index.html`, `privacy.html` and `styles.css` are served as they are.
+No build step: `index.html`, `privacy.html`, `styles.css` and `site.js` are served as they are. Screenshots of the app live in `img/` as WebP, with a `-dark` copy of each for dark mode. The font is Manrope (SIL Open Font License, see `fonts/OFL.txt`), served from this repo.
+
+The product name is written **poditor studio**, all lowercase.
 
 ## Publishing on GitHub Pages
 
