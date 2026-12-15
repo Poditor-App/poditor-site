@@ -3,95 +3,320 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Poditor: plan and finish podcast episodes</title>
-  <meta name="description" content="Poditor plans your podcast episodes, pulls the transcript from your YouTube stream replay, and writes the titles, summaries and chapters from it.">
+  <title>poditor studio: episode planning and post-production for podcasts that stream on YouTube</title>
+  <meta name="description" content="Plan each episode, pull the transcript from your YouTube stream replay, and get titles, show notes and chapters written from what was said on air.">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://poditor.app/">
-  <meta property="og:title" content="Poditor">
-  <meta property="og:description" content="Plan the episode. Stream it. Poditor drafts the rest.">
+  <meta property="og:title" content="poditor studio">
+  <meta property="og:description" content="Episode planning and post-production for podcasts that stream on YouTube.">
   <meta property="og:image" content="https://poditor.app/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/opus-nexus-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <header>
+  <header class="topbar">
     <div class="wrap">
-      <a class="brand" href="/"><img src="/favicon.svg" alt="">Poditor</a>
-      <nav>
-        <a class="link" href="#features">Features</a>
-        <a class="link" href="#how">How it works</a>
-        <a class="btn primary" href="https://studio.poditor.app">Sign in</a>
+      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="20" height="23">poditor studio</a>
+      <nav class="sections" aria-label="Sections">
+        <a href="#plan">Plan</a>
+        <a href="#films">Films</a>
+        <a href="#transcript">Transcript</a>
+        <a href="#producer">Digital Producer</a>
+        <a href="#publish">Publish</a>
+        <a href="#shows">Shows</a>
+        <a href="#data">Your data</a>
       </nav>
+      <a class="btn primary" href="https://studio.poditor.app">Sign in</a>
     </div>
   </header>
 
   <main>
-    <div class="hero wrap">
-      <h1>Plan the episode. Stream it. Poditor drafts the rest.</h1>
-      <p>Poditor keeps your episode plans in one place, pulls the transcript from your YouTube stream replay, and drafts the titles, show notes and chapters from what was actually said.</p>
-      <div class="actions">
-        <a class="btn primary lg" href="https://studio.poditor.app">Sign in with Google</a>
-        <a class="btn lg" href="#how">See how it works</a>
-      </div>
-    </div>
-
-    <section class="alt" id="features">
+    <section class="hero">
       <div class="wrap">
-        <h2>Everything between the idea and the upload</h2>
-        <p class="lead">Built for shows that stream live on YouTube and publish as a podcast.</p>
-        <div class="grid">
-          <div class="card"><div class="icon">1</div><h3>Episode planning</h3><p>Topic, guests, air date, a timed rundown with talking points, and research links for every episode.</p></div>
-          <div class="card"><div class="icon">2</div><h3>Film lookup</h3><p>Add a film and get the poster, director, cast, runtime and synopsis, so names are spelled right everywhere.</p></div>
-          <div class="card"><div class="icon">3</div><h3>Replay transcripts</h3><p>Pick the stream replay and Poditor requests its captions, cleans them up, and exports TXT or SRT.</p></div>
-          <div class="card"><div class="icon">4</div><h3>Digital Producer</h3><p>Writes title options, a Spotify summary, a YouTube description, chapters and keywords from the transcript and your plan, specific to what was said on the show.</p></div>
-          <div class="card"><div class="icon">5</div><h3>Publish checklist</h3><p>Each show has its own list of steps, so nothing gets missed before an episode goes out.</p></div>
-          <div class="card"><div class="icon">6</div><h3>Saved to your Drive</h3><p>Transcripts and show notes go into a folder for each show and episode in your own Google Drive.</p></div>
+        <p class="eyebrow">
+          <svg class="mark draw" viewBox="0 0 80 93" aria-hidden="true"><path pathLength="1" d="M4 93V40A36 36 0 1 1 24 72.25"/><path pathLength="1" d="M14 93V40A26 26 0 1 1 24 60.49"/><path pathLength="1" d="M24 93V40a16 16 0 1 1 16 16A16 16 0 0 1 24 40"/></svg>
+          In beta with Popcorn Tribunal and Lock Stock &amp; Talk
+        </p>
+        <h1>Episode planning and post&#8209;production for podcasts that stream on YouTube.</h1>
+        <p class="sub">Plan the episode and run the show from your rundown. After you go off air, poditor studio pulls the transcript from the stream replay, and Digital Producer writes the titles, Spotify summary, YouTube description and chapters from what was said.</p>
+        <div class="actions">
+          <a class="btn primary lg" href="https://studio.poditor.app">Open poditor studio</a>
+          <a class="btn lg" href="#plan">Walk through an episode</a>
+        </div>
+
+        <figure class="frame hero-shot">
+          <figcaption class="frame-bar"><span>studio.poditor.app /</span> Popcorn Tribunal / Heat (1995) / <b>Digital Producer</b></figcaption>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="/img/producer-dark.webp">
+            <img src="/img/producer.webp" width="2720" height="1720" alt="poditor studio showing the Digital Producer tab for a Popcorn Tribunal episode about Heat (1995), with four title options and a Spotify summary.">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section id="plan" class="feature">
+      <div class="wrap">
+        <div class="feature-text">
+          <div class="head">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+              <path class="d" pathLength="1" d="M24 6A18 18 0 1 1 8.4 15"/>
+              <path class="d d2" pathLength="1" d="M24 13A11 11 0 1 1 13 24"/>
+              <path class="hand" d="M24 24V9"/>
+            </svg>
+            <p class="kicker">Pre-production</p>
+            <h2>A plan and a rundown for every episode</h2>
+          </div>
+          <div class="body">
+            <p>Working title, topic, air date and guests sit on one card, with a notes box for anything Digital Producer should know later: running jokes, segment names, links to mention.</p>
+            <p>The rundown adds up the minutes as you build it and shows when each segment starts, so you know the diner scene comes up at 17 minutes before you go live.</p>
+            <ul class="facts">
+              <li><b>Research</b> links with a note on each one</li>
+              <li><b>Status</b> from Idea through Published, with a dashboard of what still needs finishing</li>
+              <li><b>Guest names</b> are spelled once and reused everywhere</li>
+            </ul>
+          </div>
+        </div>
+        <figure class="frame">
+          <figcaption class="frame-bar">Heat (1995) / <b>Rundown</b></figcaption>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="/img/rundown-dark.webp">
+            <img src="/img/rundown.webp" width="2200" height="1384" loading="lazy" alt="The Rundown tab with five segments, their minutes and start times.">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section id="films" class="feature">
+      <div class="wrap">
+        <div class="feature-text">
+          <div class="head">
+            <svg class="icon spin" viewBox="0 0 48 48" aria-hidden="true">
+              <circle class="d" pathLength="1" cx="24" cy="24" r="19"/>
+              <path class="r1" d="M24 12A12 12 0 0 1 36 24"/>
+              <path class="r2" d="M24 31A7 7 0 0 1 17 24"/>
+              <circle cx="24" cy="24" r="2" class="dot"/>
+            </svg>
+            <p class="kicker">Pre-production</p>
+            <h2>Look a film up once, spell it right everywhere</h2>
+          </div>
+          <div class="body">
+            <p>Start typing a title and results drop down as you go. Pick one and poditor studio adds the poster, director, runtime, cast and synopsis to the episode.</p>
+            <p>Digital Producer uses those names when it writes, so nobody has to fix "De Nero" in the YouTube description at midnight. Film lookup is a switch on each show, so a show that isn't about movies can leave it off.</p>
+          </div>
+        </div>
+        <figure class="frame">
+          <figcaption class="frame-bar">Heat (1995) / <b>Films</b></figcaption>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="/img/films-dark.webp">
+            <img src="/img/films.webp" width="2200" height="1144" loading="lazy" alt="The Films tab with Heat, Thief and Collateral added to the episode.">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section id="transcript" class="feature">
+      <div class="wrap">
+        <div class="feature-text">
+          <div class="head">
+            <svg class="icon wave" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M7 18v12"/><path d="M14 12v24"/><path d="M21 6v36"/><path d="M28 14v20"/><path d="M35 9v30"/><path d="M42 19v10"/>
+            </svg>
+            <p class="kicker">Post-production</p>
+            <h2>The transcript comes from your stream replay</h2>
+          </div>
+          <div class="body">
+            <p>When the stream ends, pick the replay from your channel and request its captions. poditor studio cleans up the auto-captions into timestamped lines you can read, search and export as TXT or SRT.</p>
+            <p>poditor studio only reads from YouTube. It never uploads, edits or posts anything on your channel.</p>
+          </div>
+        </div>
+        <figure class="frame">
+          <figcaption class="frame-bar">Heat (1995) / <b>Replay &amp; transcript</b></figcaption>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="/img/transcript-dark.webp">
+            <img src="/img/transcript.webp" width="2200" height="944" loading="lazy" alt="The Replay and transcript tab with the linked stream replay and a timestamped transcript.">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section id="producer" class="feature">
+      <div class="wrap">
+        <div class="feature-text">
+          <div class="head">
+            <svg class="icon write" viewBox="0 0 80 93" aria-hidden="true">
+              <path class="d" pathLength="1" d="M4 93V40A36 36 0 1 1 24 72.25"/>
+              <path class="d d2" pathLength="1" d="M14 93V40A26 26 0 1 1 24 60.49"/>
+              <path class="d d3" pathLength="1" d="M24 93V40a16 16 0 1 1 16 16A16 16 0 0 1 24 40"/>
+            </svg>
+            <p class="kicker">Post-production</p>
+            <h2>Titles and show notes from what was actually said</h2>
+          </div>
+          <div class="body">
+            <p>Digital Producer reads the transcript, your plan notes, the film details and the show's writing profile. It drafts title options, a Spotify summary, a YouTube description, timestamped chapters and keywords.</p>
+            <p>Everything stays editable, with a character count against your show's limits. Regenerate one card without touching the others. Try picking a title below.</p>
+          </div>
+        </div>
+
+        <div class="demo" aria-label="Title picker example">
+          <div class="demo-card">
+            <div class="demo-head"><h3>Title options</h3><span class="muted">Popcorn Tribunal, Heat (1995)</span></div>
+            <div class="options" role="radiogroup" aria-label="Title options">
+              <label class="opt"><input type="radio" name="t" checked><span>Heat (1995) | The diner scene is still undefeated</span><em></em></label>
+              <label class="opt"><input type="radio" name="t"><span>Heat (1995) | Pacino, De Niro and one cup of coffee</span><em></em></label>
+              <label class="opt"><input type="radio" name="t"><span>Heat (1995) | Why Marines study the downtown shootout</span><em></em></label>
+              <label class="opt"><input type="radio" name="t"><span>Heat (1995) | Ninety-one percent guilty</span><em></em></label>
+            </div>
+            <label class="final">Final title
+              <input id="final" type="text" value="Heat (1995) | The diner scene is still undefeated" maxlength="90">
+            </label>
+            <p class="count"><span id="count">49</span> / 70 characters</p>
+          </div>
+          <div class="demo-card">
+            <div class="demo-head"><h3>Chapters</h3><span class="muted">From the transcript</span></div>
+            <ol class="chapters">
+              <li><time>0:00</time>Court is in session</li>
+              <li><time>5:12</time>The armored car job</li>
+              <li><time>24:20</time>The diner</li>
+              <li><time>45:10</time>Downtown shootout</li>
+              <li><time>1:08:00</time>The verdict</li>
+            </ol>
+            <p class="small muted">Digital Producer runs on your own Claude, OpenAI or Gemini account. Your browser calls it directly with your key.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="how">
+    <section id="publish" class="feature">
       <div class="wrap">
-        <h2>How it works</h2>
-        <p class="lead">Three steps per episode.</p>
-        <div class="steps">
-          <div class="card"><h3>Plan</h3><p>Write the plan and rundown before you go live, and add the films you'll talk about.</p></div>
-          <div class="card"><h3>Stream</h3><p>Go live on YouTube as usual. Afterwards, link the replay and request its transcript.</p></div>
-          <div class="card"><h3>Finish</h3><p>Digital Producer drafts the titles, summary, description and chapters. Edit what you want and work through the checklist.</p></div>
+        <div class="feature-text">
+          <div class="head">
+            <svg class="icon cast" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M8 44V30"/>
+              <path class="a1" d="M8 30A8 8 0 0 1 16 22"/>
+              <path class="a2" d="M8 30A16 16 0 0 1 24 14"/>
+              <path class="a3" d="M8 30A24 24 0 0 1 32 6"/>
+            </svg>
+            <p class="kicker">Post-production</p>
+            <h2>A publish checklist for each show</h2>
+          </div>
+          <div class="body">
+            <p>Every show has its own list of steps, and new episodes start from it. Tick the last one and the episode is marked Published. If the show's RSS feed is connected, poditor studio spots the episode in the feed and marks it for you.</p>
+            <p>Save to Drive writes the transcript as TXT and SRT, plus a show notes Google Doc with the titles, summary, description, chapters and film details, into a folder for the show and episode.</p>
+          </div>
+        </div>
+        <figure class="frame">
+          <figcaption class="frame-bar">Heat (1995) / <b>Publish</b></figcaption>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="/img/publish-dark.webp">
+            <img src="/img/publish.webp" width="2200" height="904" loading="lazy" alt="The Publish tab with a six step checklist and the Google Drive card.">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section id="shows" class="feature">
+      <div class="wrap">
+        <div class="feature-text">
+          <div class="head">
+            <svg class="icon rss" viewBox="0 0 48 48" aria-hidden="true">
+              <circle class="a1" cx="10" cy="38" r="3.5"/>
+              <path class="a2" d="M7 24A17 17 0 0 1 24 41"/>
+              <path class="a3" d="M7 12A29 29 0 0 1 36 41"/>
+            </svg>
+            <p class="kicker">Shows</p>
+            <h2>Each show keeps its own voice</h2>
+          </div>
+          <div class="body">
+            <p>A show's writing profile holds its tone, title format, words to avoid and length limits. Popcorn Tribunal can be loose and loud while Lock Stock &amp; Talk stays dry, and Digital Producer writes each one the way it sounds.</p>
+            <p>Add the podcast RSS feed and the show page fills in with your cover art, categories, episode count and latest release.</p>
+          </div>
+        </div>
+        <figure class="frame">
+          <figcaption class="frame-bar">Shows / <b>Popcorn Tribunal</b></figcaption>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="/img/show-dark.webp">
+            <img src="/img/show.webp" width="2200" height="1240" loading="lazy" alt="The Popcorn Tribunal show page with the header from its RSS feed and the writing profile.">
+          </picture>
+        </figure>
+        <div class="phones">
+          <div class="phones-text">
+            <h3>On your phone between takes</h3>
+            <p>poditor studio runs in your phone's browser too, so you can check the rundown from the studio chair or tick off the checklist after the upload.</p>
+          </div>
+          <picture class="phone">
+            <source media="(prefers-color-scheme: dark)" srcset="/img/dashboard-phone-dark.webp">
+            <img src="/img/dashboard-phone.webp" width="780" height="1688" loading="lazy" alt="The poditor studio dashboard on a phone.">
+          </picture>
+          <picture class="phone">
+            <source media="(prefers-color-scheme: dark)" srcset="/img/show-phone-dark.webp">
+            <img src="/img/show-phone.webp" width="780" height="1688" loading="lazy" alt="The Popcorn Tribunal show page on a phone.">
+          </picture>
         </div>
       </div>
     </section>
 
-    <section class="alt">
+    <section id="data" class="feature">
       <div class="wrap">
-        <h2>Your accounts, your keys</h2>
-        <p class="lead">Sign in with Google. Your shows and episodes are saved to your Poditor account, and exports go to your own Google Drive. Digital Producer runs on your own Claude, OpenAI or Gemini account, called straight from your browser.</p>
+        <div class="feature-text">
+          <div class="head">
+            <svg class="icon lock" viewBox="0 0 48 48" aria-hidden="true">
+              <path class="shackle" d="M14 22V16A10 10 0 0 1 34 16V22"/>
+              <rect x="8" y="22" width="32" height="22" rx="3"/>
+              <circle cx="24" cy="33" r="3.5"/>
+            </svg>
+            <p class="kicker">Your data</p>
+            <h2>Your accounts, your keys</h2>
+          </div>
+          <div class="body">
+            <p>You sign in with Google. Your shows and episodes are saved to your poditor studio account, and exports land in your own Drive.</p>
+          </div>
+        </div>
+        <div class="trio">
+          <div>
+            <h3>Google</h3>
+            <p>Drive access covers only the files poditor studio creates. YouTube access is used to read your videos and captions.</p>
+          </div>
+          <div>
+            <h3>Your AI key</h3>
+            <p>Your Claude, OpenAI or Gemini key stays in your browser and is never stored on poditor studio's server.</p>
+          </div>
+          <div>
+            <h3>No uploads</h3>
+            <p>poditor studio doesn't take your audio and doesn't post to YouTube or Spotify. You stay in charge of what goes out.</p>
+          </div>
+        </div>
+        <p class="more"><a href="/privacy.html">Read the privacy page</a></p>
       </div>
     </section>
 
-    <section class="cta">
+    <section class="closing">
       <div class="wrap">
-        <h2>Ready for your next episode?</h2>
-        <p>Poditor is in beta.</p>
-        <a class="btn primary lg" href="https://studio.poditor.app">Open Poditor Studio</a>
+        <div>
+          <h2>poditor studio is in beta</h2>
+          <p>Sign in with the Google account that runs your YouTube channel to get started.</p>
+        </div>
+        <a class="btn primary lg" href="https://studio.poditor.app">Open poditor studio</a>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
-      <span>&copy; <span id="year">2026</span> Poditor</span>
+      <span>&copy; <span id="year">2026</span> poditor studio</span>
       <nav>
         <a href="/privacy.html">Privacy</a>
         <a href="https://studio.poditor.app">Sign in</a>
       </nav>
     </div>
   </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="/site.js" defer></script>
 </body>
 </html>
