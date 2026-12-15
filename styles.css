@@ -236,13 +236,30 @@ h2 { font-family: var(--display); font-size: clamp(30px, 3.6vw, 42px); line-heig
 .phones-text p { color: var(--muted); margin: 0; max-width: 420px; }
 .phone img { border: 1px solid var(--border-strong); border-radius: 26px; box-shadow: 0 0 0 5px var(--frame-ring), var(--shadow); }
 
-/* Why: the scattered work */
+/* Why: the usual way versus Poditor Studio */
 .why { padding: 96px 0 0; }
-.why-head { max-width: 720px; }
-.scatter { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--border); border-left: 1px solid var(--border); }
-.scatter li { padding: 18px 20px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); color: var(--muted); font-size: 15px; position: relative; padding-left: 40px; }
-.scatter li::before { content: ''; position: absolute; left: 18px; top: 26px; width: 10px; height: 2px; background: var(--border-strong); }
-.why-answer { margin: 28px 0 0; font-size: 19px; font-weight: 600; max-width: 760px; }
+.why-head { max-width: 760px; }
+.why-head p:last-child { color: var(--muted); font-size: 17px; margin: 0; }
+.compare { margin-top: 36px; border: 1px solid var(--border); border-radius: 14px; background: var(--panel); overflow: hidden; }
+.compare-head, .compare li { display: grid; grid-template-columns: 1fr 1fr; }
+.compare-head span { padding: 12px 22px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); background: var(--surface); border-bottom: 1px solid var(--border); }
+.compare-head span + span { color: var(--accent); border-left: 1px solid var(--border); }
+.compare ul { list-style: none; padding: 0; margin: 0; }
+.compare li + li { border-top: 1px solid var(--border); }
+.compare p { display: flex; gap: 12px; align-items: flex-start; margin: 0; padding: 14px 22px; font-size: 15px; line-height: 1.5; }
+.compare .old { color: var(--muted); }
+.compare .new { font-weight: 600; border-left: 1px solid var(--border); }
+.compare svg { flex: none; width: 20px; height: 20px; margin-top: 1px; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.compare .x { stroke: var(--border-strong); stroke-width: 2.2; }
+.compare .ok { padding: 2px; border-radius: 50%; background: var(--accent-soft); stroke: var(--accent); stroke-width: 2.6; }
+.js .why .ok path { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.why.seen .ok path { animation: draw .4s ease-out forwards; animation-delay: .2s; }
+.why.seen li:nth-child(2) .ok path { animation-delay: .3s; }
+.why.seen li:nth-child(3) .ok path { animation-delay: .4s; }
+.why.seen li:nth-child(4) .ok path { animation-delay: .5s; }
+.why.seen li:nth-child(5) .ok path { animation-delay: .6s; }
+.why.seen li:nth-child(6) .ok path { animation-delay: .7s; }
+.why-answer { margin: 44px 0 0; font-size: 19px; font-weight: 600; max-width: 760px; }
 
 /* Production lifecycle */
 .flow { margin-top: 96px; padding: 64px 0 68px; background: var(--panel); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
@@ -341,7 +358,6 @@ header .top-actions .btn, header nav:not(.sections) .btn, header .theme-toggle {
   .steps li:last-child { padding-bottom: 0; }
   .step-n { grid-row: span 2; margin: 0; }
   .steps h3 { margin-top: 6px; }
-  .scatter { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 820px) {
   .demo { grid-template-columns: 1fr; }
@@ -363,7 +379,12 @@ header .top-actions .btn, header nav:not(.sections) .btn, header .theme-toggle {
   .frame picture { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .frame img { width: 720px; max-width: none; }
   .closing { margin-top: 80px; }
-  .scatter { grid-template-columns: 1fr; }
+  .compare-head { display: none; }
+  .compare li { grid-template-columns: 1fr; padding: 12px 16px; }
+  .compare p { padding: 0; font-size: 14.5px; gap: 10px; }
+  .compare .old { font-size: 13.5px; margin-bottom: 6px; }
+  .compare .new { border-left: 0; }
+  .compare .x { width: 16px; height: 16px; margin: 2px 2px 0; }
   .why { padding-top: 72px; }
   .flow { margin-top: 72px; padding: 48px 0; }
   .feature.band { margin-top: 80px; padding: 64px 0; }
@@ -371,7 +392,7 @@ header .top-actions .btn, header nav:not(.sections) .btn, header .theme-toggle {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .icon *, .mark path { animation: none !important; transition: none !important; stroke-dashoffset: 0 !important; transform: none !important; }
+  .icon *, .mark path, .compare .ok path { animation: none !important; transition: none !important; stroke-dashoffset: 0 !important; transform: none !important; }
 }
 .nowrap { white-space: nowrap; }
 @media (max-width: 380px) {
