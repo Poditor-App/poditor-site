@@ -23,7 +23,7 @@ const current = new IntersectionObserver((entries) => {
     links.get(e.target.id)?.classList.add('active');
   }
 }, { rootMargin: '-45% 0px -50% 0px' });
-document.querySelectorAll('.feature').forEach((s) => { seen.observe(s); current.observe(s); });
+document.querySelectorAll('.feature, .flow').forEach((s) => { seen.observe(s); current.observe(s); });
 const hero = document.querySelector('.hero');
 if (hero) new IntersectionObserver(([e]) => { if (e.isIntersecting) links.forEach((a) => a.classList.remove('active')); }, { rootMargin: '-45% 0px -50% 0px' }).observe(hero);
 
